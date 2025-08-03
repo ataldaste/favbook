@@ -14,7 +14,7 @@ const Colleague = ({ id }) => {
             <div className="text-center">
               <div className="bg-gray-800 border border-purple-800/50 rounded-full w-32 h-32 mx-auto mb-4 overflow-hidden flex items-center justify-center">
                 <img
-                  src="../src/assets/moi.jpg"
+                  src="../src/assets/moises.jpg"
                   alt="Moisés Corrêa" >
                 </img> 
               </div>
